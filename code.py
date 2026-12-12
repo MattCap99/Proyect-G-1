@@ -1,6 +1,6 @@
 #V4
-nombre = "Stem"
-apellido = "Tech"
+nombre = "Closer"
+apellido = "Capital"
 
 saludo = "Hi! " + nombre + " " + apellido + ", how are you?"
 print(saludo)
