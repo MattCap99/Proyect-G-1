@@ -1,6 +1,6 @@
 #V4
-nombre = "Nova"
-apellido = "AngelBattle"
+nombre = "Novax"
+apellido = "Lastversion"
 
 saludo = "Hi! " + nombre + " " + apellido + ", how are you?"
 print(saludo)
