@@ -1,5 +1,5 @@
 #V4
-nombre = "Novax"
+nombre = "Stem"
 apellido = "Tech"
 
 saludo = "Hi! " + nombre + " " + apellido + ", how are you?"
